@@ -1162,6 +1162,11 @@ module.exports = {
           "05.ai大模型/157.一大批程序员，正在被AI挤下牌桌.md",
           "一大批程序员，正在被AI挤下牌桌",
           "/pages/ai-mx4xr19l/"
+        ],
+        [
+          "05.ai大模型/158.再见了 Cursor，AI 创业的草莽时代结束了.md",
+          "再见了 Cursor，AI 创业的草莽时代结束了",
+          "/pages/ai-mx6opmcp/"
         ]
       ]
     }

@@ -1177,6 +1177,11 @@ module.exports = {
           "05.ai大模型/160.用了 AI 之后，我变得不幸福了.md",
           "用了 AI 之后，我变得不幸福了",
           "/pages/ai-mxa5ve7j/"
+        ],
+        [
+          "05.ai大模型/161.OA联手，挡得住AI这只“灰犀牛”吗？.md",
+          "OA联手，挡得住AI这只“灰犀牛”吗？",
+          "/pages/ai-mxbkses3/"
         ]
       ]
     }

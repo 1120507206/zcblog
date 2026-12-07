@@ -1182,6 +1182,11 @@ module.exports = {
           "05.ai大模型/161.OA联手，挡得住AI这只“灰犀牛”吗？.md",
           "OA联手，挡得住AI这只“灰犀牛”吗？",
           "/pages/ai-mxbkses3/"
+        ],
+        [
+          "05.ai大模型/162.OpenAI研究员辞职刷屏：AI正把人类关进动物园.md",
+          "OpenAI研究员辞职刷屏：AI正把人类关进动物园",
+          "/pages/ai-mxd22n82/"
         ]
       ]
     }

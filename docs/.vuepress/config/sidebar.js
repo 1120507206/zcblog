@@ -1192,6 +1192,11 @@ module.exports = {
           "05.ai大模型/163.国产大模型，出了一口恶气.md",
           "国产大模型，出了一口恶气",
           "/pages/ai-mxemccj5/"
+        ],
+        [
+          "05.ai大模型/164.连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」.md",
+          "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
+          "/pages/ai-mxg38e25/"
         ]
       ]
     }

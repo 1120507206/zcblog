@@ -1197,6 +1197,11 @@ module.exports = {
           "05.ai大模型/164.连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」.md",
           "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
           "/pages/ai-mxg38e25/"
+        ],
+        [
+          "05.ai大模型/165.前 iOS 灵魂设计师，正在为 AI 重新发明手机.md",
+          "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
+          "/pages/ai-mxhokwho/"
         ]
       ]
     }

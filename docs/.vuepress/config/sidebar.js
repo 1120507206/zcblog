@@ -1202,6 +1202,11 @@ module.exports = {
           "05.ai大模型/165.前 iOS 灵魂设计师，正在为 AI 重新发明手机.md",
           "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
           "/pages/ai-mxhokwho/"
+        ],
+        [
+          "05.ai大模型/166.刚刚，Anthropic内部模型Model 7曝光，28年AI或干完人类10万年任务.md",
+          "刚刚，Anthropic内部模型Model 7曝光，28年AI或干完人类10万年任务",
+          "/pages/ai-mxj67c1x/"
         ]
       ]
     }

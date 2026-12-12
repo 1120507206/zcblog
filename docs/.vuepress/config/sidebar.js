@@ -1207,6 +1207,11 @@ module.exports = {
           "05.ai大模型/166.刚刚，Anthropic内部模型Model 7曝光，28年AI或干完人类10万年任务.md",
           "刚刚，Anthropic内部模型Model 7曝光，28年AI或干完人类10万年任务",
           "/pages/ai-mxj67c1x/"
+        ],
+        [
+          "05.ai大模型/167.梁汝波捶碎了字节AI的部门墙.md",
+          "梁汝波捶碎了字节AI的部门墙",
+          "/pages/ai-mxkk1z85/"
         ]
       ]
     }

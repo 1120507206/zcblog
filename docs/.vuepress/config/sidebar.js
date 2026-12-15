@@ -1222,6 +1222,11 @@ module.exports = {
           "05.ai大模型/169.Anthropic调查全球近50万人：工作、友情和艺术，哪些不想交给AI？.md",
           "Anthropic调查全球近50万人：工作、友情和艺术，哪些不想交给AI？",
           "/pages/ai-mxnel09o/"
+        ],
+        [
+          "05.ai大模型/170.刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了.md",
+          "刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+          "/pages/ai-mxp4gl4b/"
         ]
       ]
     }

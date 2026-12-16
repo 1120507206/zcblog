@@ -1227,6 +1227,11 @@ module.exports = {
           "05.ai大模型/170.刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了.md",
           "刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
           "/pages/ai-mxp4gl4b/"
+        ],
+        [
+          "05.ai大模型/171.量化，会成为金融大模型的“Coding”吗？.md",
+          "量化，会成为金融大模型的“Coding”吗？",
+          "/pages/ai-mxq2vstp/"
         ]
       ]
     }

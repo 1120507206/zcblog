@@ -1232,6 +1232,11 @@ module.exports = {
           "05.ai大模型/171.量化，会成为金融大模型的“Coding”吗？.md",
           "量化，会成为金融大模型的“Coding”吗？",
           "/pages/ai-mxq2vstp/"
+        ],
+        [
+          "05.ai大模型/172.GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了.md",
+          "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+          "/pages/ai-mxr76pgl/"
         ]
       ]
     }

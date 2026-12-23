@@ -1262,6 +1262,11 @@ module.exports = {
           "05.ai大模型/177.AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大.md",
           "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
           "/pages/ai-mxyd9y2p/"
+        ],
+        [
+          "05.ai大模型/178.我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志.md",
+          "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
+          "/pages/ai-mxzrteph/"
         ]
       ]
     }

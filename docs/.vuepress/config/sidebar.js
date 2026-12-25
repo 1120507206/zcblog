@@ -1272,6 +1272,11 @@ module.exports = {
           "05.ai大模型/179.我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生.md",
           "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生",
           "/pages/ai-my17jz5j/"
+        ],
+        [
+          "05.ai大模型/180.OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼.md",
+          "OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼",
+          "/pages/ai-my2nopw0/"
         ]
       ]
     }

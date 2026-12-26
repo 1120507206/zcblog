@@ -1277,6 +1277,11 @@ module.exports = {
           "05.ai大模型/180.OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼.md",
           "OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼",
           "/pages/ai-my2nopw0/"
+        ],
+        [
+          "05.ai大模型/181.大厂集体关停Agent：AI智能体开始淘汰赛.md",
+          "大厂集体关停Agent：AI智能体开始淘汰赛",
+          "/pages/ai-my42cs8y/"
         ]
       ]
     }

@@ -1282,6 +1282,11 @@ module.exports = {
           "05.ai大模型/181.大厂集体关停Agent：AI智能体开始淘汰赛.md",
           "大厂集体关停Agent：AI智能体开始淘汰赛",
           "/pages/ai-my42cs8y/"
+        ],
+        [
+          "05.ai大模型/182.孙正义， 危如累卵.md",
+          "孙正义， 危如累卵",
+          "/pages/ai-my5hitla/"
         ]
       ]
     }

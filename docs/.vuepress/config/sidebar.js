@@ -1297,6 +1297,11 @@ module.exports = {
           "05.ai大模型/184.建议连夜卸载 Claude，这才叫 AI 安全.md",
           "建议连夜卸载 Claude，这才叫 AI 安全",
           "/pages/ai-my8eoexd/"
+        ],
+        [
+          "05.ai大模型/185.突发：谷歌承认两款Gemini最强模型代码被盗，AI格局恐遭黑客颠覆.md",
+          "突发：谷歌承认两款Gemini最强模型代码被盗，AI格局恐遭黑客颠覆",
+          "/pages/ai-my9tfq6u/"
         ]
       ]
     }

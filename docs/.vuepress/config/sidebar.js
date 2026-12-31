@@ -1302,6 +1302,11 @@ module.exports = {
           "05.ai大模型/185.突发：谷歌承认两款Gemini最强模型代码被盗，AI格局恐遭黑客颠覆.md",
           "突发：谷歌承认两款Gemini最强模型代码被盗，AI格局恐遭黑客颠覆",
           "/pages/ai-my9tfq6u/"
+        ],
+        [
+          "05.ai大模型/186.DeepSeek拿下半壁江山：中国大模型开始反攻.md",
+          "DeepSeek拿下半壁江山：中国大模型开始反攻",
+          "/pages/ai-myb911e5/"
         ]
       ]
     }
